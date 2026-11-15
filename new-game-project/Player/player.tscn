@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://cob4nqmkfs5vs"]
+
+[ext_resource type="Script" uid="uid://cvgnct86bgoci" path="res://Player/player.gd" id="1_l8h54"]
+[ext_resource type="Script" uid="uid://o3248n5e1wna" path="res://Player/fpcam.gd" id="2_4ntmi"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_4ntmi"]
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_btcbx"]
+
+[node name="player" type="CharacterBody3D" unique_id=325465187]
+script = ExtResource("1_l8h54")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=177732642]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.02909851, 0)
+shape = SubResource("CapsuleShape3D_4ntmi")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=168534222]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.02909851, 0)
+mesh = SubResource("CapsuleMesh_btcbx")
+
+[node name="head" type="Node3D" parent="." unique_id=200907583]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.4, 0)
+script = ExtResource("2_4ntmi")
+
+[node name="Camera3D" type="Camera3D" parent="head" unique_id=353137619]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.1867212, -0.1254305)
