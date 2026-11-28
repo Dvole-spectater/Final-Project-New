@@ -1,5 +1,80 @@
 [gd_scene format=3 uid="uid://easo404vu1rm"]
 
-[node name="Maingame" type="Node2D" unique_id=65177027]
+[ext_resource type="Texture2D" uid="uid://dfiwfcdpobibo" path="res://sprites/office_sprite.png" id="1_i8va4"]
+[ext_resource type="Script" uid="uid://dvg848hndtjf4" path="res://scripts/maingame.gd" id="1_nx2sv"]
+[ext_resource type="Shader" uid="uid://dlrycxk1kldg6" path="res://other/perspective.gdshader" id="2_hiawh"]
+[ext_resource type="Texture2D" uid="uid://0y8fg4d1d3xs" path="res://sprites/office_light_L.png" id="2_k15ac"]
+[ext_resource type="Texture2D" uid="uid://cpq41myp8mt16" path="res://sprites/office_light_R.png" id="3_nx2sv"]
 
-[node name="UI" type="CanvasLayer" parent="." unique_id=2062720679]
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_fcnqv"]
+shader = ExtResource("2_hiawh")
+shader_parameter/zoom = 0.1
+shader_parameter/sharpness = 2.0
+shader_parameter/direction = Vector2(0, 1)
+shader_parameter/wrapping_mode = 0
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_yf5fn"]
+size = Vector2(368, 720)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_g4v7s"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_i8va4")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_k15ac")
+}],
+"loop": 1,
+"name": &"light_on_left",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_nx2sv")
+}],
+"loop": 1,
+"name": &"light_on_right",
+"speed": 5.0
+}]
+
+[node name="maingame" type="Node2D" unique_id=65177027]
+script = ExtResource("1_nx2sv")
+
+[node name="UI" type="CanvasLayer" parent="." unique_id=446755189]
+
+[node name="ColorRect" type="ColorRect" parent="UI" unique_id=1102977419]
+material = SubResource("ShaderMaterial_fcnqv")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="sc_R" type="Area2D" parent="UI" unique_id=170498075]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="UI/sc_R" unique_id=529088952]
+position = Vector2(1161, 360)
+shape = SubResource("RectangleShape2D_yf5fn")
+
+[node name="sc_L" type="Area2D" parent="UI" unique_id=1161528375]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="UI/sc_L" unique_id=403074291]
+position = Vector2(184, 360)
+shape = SubResource("RectangleShape2D_yf5fn")
+
+[node name="office" type="AnimatedSprite2D" parent="." unique_id=1824092135]
+scale = Vector2(1.20625, 1)
+sprite_frames = SubResource("SpriteFrames_g4v7s")
+centered = false
+
+[node name="cam" type="Camera2D" parent="." unique_id=867895948]
+position = Vector2(640, 360)
+position_smoothing_enabled = true
+position_smoothing_speed = 12.0

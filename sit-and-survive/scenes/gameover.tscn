@@ -1,8 +1,10 @@
 [gd_scene format=3 uid="uid://c0ukgrqvhofxp"]
 
+[ext_resource type="Script" uid="uid://gp48evf1xc1g" path="res://scripts/gameover.gd" id="1_dy3ie"]
 [ext_resource type="Texture2D" uid="uid://cidant6ipc3k8" path="res://sprites/gameover.png" id="1_ncp31"]
 
 [node name="gameover" type="Node2D" unique_id=2002465150]
+script = ExtResource("1_dy3ie")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1493618387]
 texture = ExtResource("1_ncp31")
@@ -26,3 +28,19 @@ theme_override_font_sizes/font_size = 48
 text = "Game Over"
 horizontal_alignment = 1
 metadata/_edit_use_anchors_ = true
+
+[node name="btn_retry" type="Button" parent="UI" unique_id=1705985944]
+offset_left = 992.0
+offset_top = 104.0
+offset_right = 1232.0
+offset_bottom = 160.0
+theme_override_font_sizes/font_size = 24
+text = "TRY AGAIN?"
+
+[node name="btn_tomenu" type="Button" parent="UI" unique_id=780262393]
+offset_left = 992.0
+offset_top = 160.0
+offset_right = 1232.0
+offset_bottom = 216.0
+theme_override_font_sizes/font_size = 24
+text = "GO TO MENU"
