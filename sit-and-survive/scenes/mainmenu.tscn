@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://d0oj8cu6h6fhl"]
+
+[ext_resource type="Script" uid="uid://d0vblerh77syb" path="res://scripts/mainmenu.gd" id="1_natt5"]
+[ext_resource type="Texture2D" uid="uid://7s8g6vpr6me0" path="res://sprites/menu.png" id="2_r3g3c"]
+
+[node name="mainmenu" type="Node2D" unique_id=599399804 node_paths=PackedStringArray("btn_start")]
+script = ExtResource("1_natt5")
+btn_start = NodePath("Ui/btn_playbutton")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1408621897]
+texture = ExtResource("2_r3g3c")
+centered = false
+
+[node name="Ui" type="CanvasLayer" parent="." unique_id=802085116]
+
+[node name="title" type="Label" parent="Ui" unique_id=1162264619]
+offset_right = 40.0
+offset_bottom = 23.0
+theme_override_font_sizes/font_size = 72
+text = "One
+Night
+At
+Gubby's"
+
+[node name="btn_playbutton" type="Button" parent="Ui" unique_id=1060196357]
+offset_left = 40.0
+offset_top = 488.0
+offset_right = 280.0
+offset_bottom = 544.0
+theme_override_font_sizes/font_size = 24
+text = "START NIGHT"
