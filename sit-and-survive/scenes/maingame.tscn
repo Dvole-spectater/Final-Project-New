@@ -5,6 +5,8 @@
 [ext_resource type="Shader" uid="uid://dlrycxk1kldg6" path="res://other/perspective.gdshader" id="2_hiawh"]
 [ext_resource type="Texture2D" uid="uid://0y8fg4d1d3xs" path="res://sprites/office_light_L.png" id="2_k15ac"]
 [ext_resource type="Texture2D" uid="uid://cpq41myp8mt16" path="res://sprites/office_light_R.png" id="3_nx2sv"]
+[ext_resource type="Texture2D" uid="uid://bqvpuf3wmfh5n" path="res://sprites/office_light_LR.png" id="4_60i0e"]
+[ext_resource type="Script" uid="uid://co76tjqtcubwy" path="res://scripts/buttons.gd" id="7_wj18i"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_fcnqv"]
 shader = ExtResource("2_hiawh")
@@ -21,6 +23,15 @@ animations = [{
 "frames": [{
 "duration": 1.0,
 "texture": ExtResource("1_i8va4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_k15ac")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_nx2sv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_60i0e")
 }],
 "loop": 0,
 "name": &"default",
@@ -28,9 +39,17 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
+"texture": ExtResource("4_60i0e")
+}],
+"loop": 0,
+"name": &"light_on_both",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
 "texture": ExtResource("2_k15ac")
 }],
-"loop": 1,
+"loop": 0,
 "name": &"light_on_left",
 "speed": 5.0
 }, {
@@ -38,10 +57,13 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("3_nx2sv")
 }],
-"loop": 1,
+"loop": 0,
 "name": &"light_on_right",
 "speed": 5.0
 }]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_60i0e"]
+draw_center = false
 
 [node name="maingame" type="Node2D" unique_id=65177027]
 script = ExtResource("1_nx2sv")
@@ -74,7 +96,63 @@ scale = Vector2(1.20625, 1)
 sprite_frames = SubResource("SpriteFrames_g4v7s")
 centered = false
 
+[node name="ButtonL" type="Node2D" parent="office" unique_id=484608460]
+
+[node name="light" type="Button" parent="office/ButtonL" unique_id=140955506]
+offset_left = 179.06737
+offset_top = 304.0
+offset_right = 205.59587
+offset_bottom = 352.0
+theme_override_styles/normal = SubResource("StyleBoxFlat_60i0e")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_60i0e")
+theme_override_styles/hover = SubResource("StyleBoxFlat_60i0e")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_60i0e")
+theme_override_styles/focus = SubResource("StyleBoxFlat_60i0e")
+
+[node name="door" type="Button" parent="office/ButtonL" unique_id=671829778]
+offset_left = 278.54922
+offset_top = 384.0
+offset_right = 305.07773
+offset_bottom = 416.0
+theme_override_styles/normal = SubResource("StyleBoxFlat_60i0e")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_60i0e")
+theme_override_styles/hover = SubResource("StyleBoxFlat_60i0e")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_60i0e")
+theme_override_styles/focus = SubResource("StyleBoxFlat_60i0e")
+
+[node name="ButtonR" type="Node2D" parent="office" unique_id=20022648]
+
+[node name="light" type="Button" parent="office/ButtonR" unique_id=1227031622]
+offset_left = 1081.0364
+offset_top = 304.0
+offset_right = 1107.5648
+offset_bottom = 352.0
+theme_override_styles/normal = SubResource("StyleBoxFlat_60i0e")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_60i0e")
+theme_override_styles/hover = SubResource("StyleBoxFlat_60i0e")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_60i0e")
+theme_override_styles/focus = SubResource("StyleBoxFlat_60i0e")
+
+[node name="door" type="Button" parent="office/ButtonR" unique_id=191488860]
+offset_left = 994.81866
+offset_top = 384.0
+offset_right = 1021.34674
+offset_bottom = 416.0
+theme_override_styles/normal = SubResource("StyleBoxFlat_60i0e")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_60i0e")
+theme_override_styles/hover = SubResource("StyleBoxFlat_60i0e")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_60i0e")
+theme_override_styles/focus = SubResource("StyleBoxFlat_60i0e")
+
 [node name="cam" type="Camera2D" parent="." unique_id=867895948]
 position = Vector2(640, 360)
 position_smoothing_enabled = true
 position_smoothing_speed = 12.0
+
+[node name="logic" type="Node" parent="." unique_id=193889280]
+
+[node name="Buttons" type="Node" parent="logic" unique_id=1145042253]
+script = ExtResource("7_wj18i")
+
+[connection signal="pressed" from="office/ButtonL/light" to="logic/Buttons" method="_on_light_L_pressed"]
+[connection signal="pressed" from="office/ButtonR/light" to="logic/Buttons" method="_on_light_R_pressed"]
