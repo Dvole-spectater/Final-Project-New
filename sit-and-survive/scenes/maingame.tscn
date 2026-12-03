@@ -4,9 +4,17 @@
 [ext_resource type="Script" uid="uid://dvg848hndtjf4" path="res://scripts/maingame.gd" id="1_nx2sv"]
 [ext_resource type="Shader" uid="uid://dlrycxk1kldg6" path="res://other/perspective.gdshader" id="2_hiawh"]
 [ext_resource type="Texture2D" uid="uid://0y8fg4d1d3xs" path="res://sprites/office_light_L.png" id="2_k15ac"]
+[ext_resource type="Texture2D" uid="uid://dm5aswm5d5h7o" path="res://sprites/cam_sprites/tablet1.png" id="3_a4mnq"]
 [ext_resource type="Texture2D" uid="uid://cpq41myp8mt16" path="res://sprites/office_light_R.png" id="3_nx2sv"]
+[ext_resource type="Texture2D" uid="uid://ig7d2nhb84sc" path="res://sprites/cam_sprites/tablet2.png" id="4_8ja4j"]
 [ext_resource type="Texture2D" uid="uid://bqvpuf3wmfh5n" path="res://sprites/office_light_LR.png" id="4_60i0e"]
+[ext_resource type="Texture2D" uid="uid://bqmtgxicnf8w1" path="res://sprites/cam_sprites/tablet3.png" id="5_gt45n"]
+[ext_resource type="Texture2D" uid="uid://cuu75cdeiv263" path="res://sprites/cam_sprites/tablet4.png" id="6_j0xcf"]
+[ext_resource type="Texture2D" uid="uid://wmm1yo16asqc" path="res://sprites/cam_sprites/tablet5.png" id="7_ruyfq"]
 [ext_resource type="Script" uid="uid://co76tjqtcubwy" path="res://scripts/buttons.gd" id="7_wj18i"]
+[ext_resource type="Texture2D" uid="uid://b22s83myyustw" path="res://sprites/cam_sprites/tablet6.png" id="8_t5k4l"]
+[ext_resource type="Texture2D" uid="uid://bvm1wv5suv4xt" path="res://sprites/cam_sprites/tablet7.png" id="9_gp25p"]
+[ext_resource type="Texture2D" uid="uid://bjy1rdcpn523p" path="res://sprites/parts_and_service.png" id="10_8ja4j"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_fcnqv"]
 shader = ExtResource("2_hiawh")
@@ -17,6 +25,73 @@ shader_parameter/wrapping_mode = 0
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_yf5fn"]
 size = Vector2(368, 720)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_yf5fn"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_a4mnq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_8ja4j")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_gt45n")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_j0xcf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_ruyfq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_t5k4l")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_gp25p")
+}],
+"loop": 1,
+"name": &"camera",
+"speed": 5.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_57qmd"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("10_8ja4j")
+}],
+"loop": 1,
+"name": &"C1",
+"speed": 5.0
+}, {
+"frames": [],
+"loop": 1,
+"name": &"C1_enemey",
+"speed": 5.0
+}, {
+"frames": [],
+"loop": 1,
+"name": &"C1_no_enemy",
+"speed": 5.0
+}, {
+"frames": [],
+"loop": 1,
+"name": &"C2",
+"speed": 5.0
+}]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_d0u6y"]
+bg_color = Color(0.12041845, 0.12041847, 0.12041838, 1)
+border_width_left = 150
+border_width_right = 150
+border_color = Color(0.0013632964, 0.0011143296, 0.0013260843, 1)
+border_blend = true
+corner_radius_top_left = 45
+corner_radius_top_right = 45
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_g4v7s"]
+size = Vector2(562, 66)
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_g4v7s"]
 animations = [{
@@ -90,6 +165,40 @@ shape = SubResource("RectangleShape2D_yf5fn")
 [node name="CollisionShape2D" type="CollisionShape2D" parent="UI/sc_L" unique_id=403074291]
 position = Vector2(184, 360)
 shape = SubResource("RectangleShape2D_yf5fn")
+
+[node name="monitor_anim" type="AnimatedSprite2D" parent="UI" unique_id=2037582451]
+sprite_frames = SubResource("SpriteFrames_yf5fn")
+animation = &"camera"
+centered = false
+
+[node name="Camera_UI" type="Control" parent="UI" unique_id=1240433754]
+layout_mode = 3
+anchors_preset = 0
+offset_left = 360.0
+offset_top = 657.0
+offset_right = 400.0
+offset_bottom = 697.0
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="UI/Camera_UI" unique_id=1313017333]
+position = Vector2(-360, -656)
+sprite_frames = SubResource("SpriteFrames_57qmd")
+animation = &"C1"
+centered = false
+
+[node name="area_lablecamera" type="Label" parent="UI" unique_id=2083477627]
+offset_left = 360.0
+offset_top = 657.0
+offset_right = 921.0
+offset_bottom = 722.0
+theme_override_font_sizes/font_size = 35
+theme_override_styles/normal = SubResource("StyleBoxFlat_d0u6y")
+text = ">>>Camera <<<"
+
+[node name="area_camerahover" type="Area2D" parent="UI/area_lablecamera" unique_id=206438343]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="UI/area_lablecamera/area_camerahover" unique_id=793715069]
+position = Vector2(281, 32)
+shape = SubResource("RectangleShape2D_g4v7s")
 
 [node name="office" type="AnimatedSprite2D" parent="." unique_id=1824092135]
 scale = Vector2(1.20625, 1)
