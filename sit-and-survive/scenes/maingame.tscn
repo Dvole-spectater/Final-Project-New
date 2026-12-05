@@ -14,7 +14,11 @@
 [ext_resource type="Script" uid="uid://co76tjqtcubwy" path="res://scripts/buttons.gd" id="7_wj18i"]
 [ext_resource type="Texture2D" uid="uid://b22s83myyustw" path="res://sprites/cam_sprites/tablet6.png" id="8_t5k4l"]
 [ext_resource type="Texture2D" uid="uid://bvm1wv5suv4xt" path="res://sprites/cam_sprites/tablet7.png" id="9_gp25p"]
-[ext_resource type="Texture2D" uid="uid://bjy1rdcpn523p" path="res://sprites/parts_and_service.png" id="10_8ja4j"]
+[ext_resource type="Texture2D" uid="uid://bjy1rdcpn523p" path="res://sprites/cam_povs/parts_and_service.png" id="10_8ja4j"]
+[ext_resource type="Texture2D" uid="uid://cd26finoon5bq" path="res://sprites/cam_povs/stage.png" id="10_t5k4l"]
+[ext_resource type="Texture2D" uid="uid://cku7ucnx41f3f" path="res://sprites/cam_povs/stage_nullf.png" id="11_gp25p"]
+[ext_resource type="Texture2D" uid="uid://dba5jxeqgrv8f" path="res://sprites/cam_povs/stage_nullp.png" id="12_dwffs"]
+[ext_resource type="Texture2D" uid="uid://hhy516kr7n5s" path="res://sprites/cam_povs/hallway.png" id="13_7orvr"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_fcnqv"]
 shader = ExtResource("2_hiawh")
@@ -59,25 +63,42 @@ animations = [{
 animations = [{
 "frames": [{
 "duration": 1.0,
-"texture": ExtResource("10_8ja4j")
+"texture": ExtResource("10_t5k4l")
 }],
 "loop": 1,
 "name": &"C1",
 "speed": 5.0
 }, {
-"frames": [],
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("11_gp25p")
+}],
 "loop": 1,
-"name": &"C1_enemey",
+"name": &"C1_no_freddy",
 "speed": 5.0
 }, {
-"frames": [],
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("12_dwffs")
+}],
 "loop": 1,
-"name": &"C1_no_enemy",
+"name": &"C1_no_pubby",
 "speed": 5.0
 }, {
-"frames": [],
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("13_7orvr")
+}],
 "loop": 1,
 "name": &"C2",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("10_8ja4j")
+}],
+"loop": 1,
+"name": &"C3",
 "speed": 5.0
 }]
 
@@ -182,7 +203,7 @@ offset_bottom = 697.0
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="UI/Camera_UI" unique_id=1313017333]
 position = Vector2(-360, -656)
 sprite_frames = SubResource("SpriteFrames_57qmd")
-animation = &"C1"
+animation = &"C3"
 centered = false
 
 [node name="area_lablecamera" type="Label" parent="UI" unique_id=2083477627]
