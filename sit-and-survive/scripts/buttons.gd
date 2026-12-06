@@ -19,6 +19,7 @@ var tempuse = 1
 func _on_light_L_pressed() -> void:
 	l_light = !l_light
 	if l_light:
+		$"../../office/audio/ll".play()
 		l_sprite += 1
 		tempuse += 1
 		if r_light:
@@ -26,6 +27,7 @@ func _on_light_L_pressed() -> void:
 			r_sprite -= 2
 			tempuse -= 1
 	else:
+		$"../../office/audio/rl".stop()
 		l_sprite -= 1
 		tempuse -= 1
 	_upd_frames()
@@ -37,6 +39,7 @@ func _upd_frames():
 func _on_light_R_pressed() -> void:
 	r_light = !r_light
 	if r_light:
+		$"../../office/audio/rl".play()
 		r_sprite += 2
 		tempuse += 1
 		if l_light:
@@ -44,6 +47,7 @@ func _on_light_R_pressed() -> void:
 			l_sprite -= 1
 			tempuse -= 1
 	else:
+		$"../../office/audio/rl".stop()
 		tempuse -= 1
 		r_sprite -= 2
 	_upd_frames2()
@@ -59,6 +63,7 @@ func _on_door_L_pressed() -> void:
 	if door_l.is_playing():
 		return
 	l_door = !l_door
+	$"../../office/audio/ld".play()
 	if l_door:
 		door_l.play("default")
 		l_sprited += 2
@@ -74,6 +79,7 @@ func _on_door_R_pressed() -> void:
 	if door_r.is_playing():
 		return
 	r_door = !r_door
+	$"../../office/audio/rd".play()
 	if r_door:
 		door_r.play("default")
 		r_sprited += 2
@@ -83,3 +89,7 @@ func _on_door_R_pressed() -> void:
 		r_sprited -= 2
 		tempuse -= 1
 	_upd_frames3()
+
+
+func _honk() -> void:
+	$"../../office/audio/honk".play()
