@@ -24,6 +24,7 @@ func _on_light_L_pressed() -> void:
 		if r_light:
 			r_light = false
 			r_sprite -= 2
+			tempuse -= 1
 	else:
 		l_sprite -= 1
 		tempuse -= 1
