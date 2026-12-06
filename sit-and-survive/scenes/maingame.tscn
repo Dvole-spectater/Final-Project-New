@@ -7,7 +7,6 @@
 [ext_resource type="Texture2D" uid="uid://dm5aswm5d5h7o" path="res://sprites/cam_sprites/tablet1.png" id="3_a4mnq"]
 [ext_resource type="Texture2D" uid="uid://cpq41myp8mt16" path="res://sprites/office_light_R.png" id="3_nx2sv"]
 [ext_resource type="Texture2D" uid="uid://ig7d2nhb84sc" path="res://sprites/cam_sprites/tablet2.png" id="4_8ja4j"]
-[ext_resource type="Texture2D" uid="uid://bqvpuf3wmfh5n" path="res://sprites/office_light_LR.png" id="4_60i0e"]
 [ext_resource type="Texture2D" uid="uid://bqmtgxicnf8w1" path="res://sprites/cam_sprites/tablet3.png" id="5_gt45n"]
 [ext_resource type="Texture2D" uid="uid://cuu75cdeiv263" path="res://sprites/cam_sprites/tablet4.png" id="6_j0xcf"]
 [ext_resource type="Texture2D" uid="uid://wmm1yo16asqc" path="res://sprites/cam_sprites/tablet5.png" id="7_ruyfq"]
@@ -19,6 +18,14 @@
 [ext_resource type="Texture2D" uid="uid://cku7ucnx41f3f" path="res://sprites/cam_povs/stage_nullf.png" id="11_gp25p"]
 [ext_resource type="Texture2D" uid="uid://dba5jxeqgrv8f" path="res://sprites/cam_povs/stage_nullp.png" id="12_dwffs"]
 [ext_resource type="Texture2D" uid="uid://hhy516kr7n5s" path="res://sprites/cam_povs/hallway.png" id="13_7orvr"]
+[ext_resource type="Texture2D" uid="uid://qet4uuqxidf4" path="res://sprites/power_bar/bar1.png" id="15_kk78y"]
+[ext_resource type="Texture2D" uid="uid://cheijqm86rtb4" path="res://sprites/power_bar/bar2.png" id="16_ahgcb"]
+[ext_resource type="Texture2D" uid="uid://bpig4ck71733p" path="res://sprites/power_bar/bar3.png" id="17_8fug2"]
+[ext_resource type="Texture2D" uid="uid://deib16vs1d43c" path="res://sprites/power_bar/bar4.png" id="18_g53tl"]
+[ext_resource type="Texture2D" uid="uid://bpr8j1vsu854g" path="res://sprites/power_bar/bar5.png" id="19_3w1jc"]
+[ext_resource type="Texture2D" uid="uid://cs6v5dr5ssjw0" path="res://sprites/door_sprites/office_door_L.png" id="19_gp25p"]
+[ext_resource type="Texture2D" uid="uid://ct55rv6umhpga" path="res://sprites/door_sprites/office_door_R.png" id="20_dwffs"]
+[ext_resource type="Script" uid="uid://blxutwho52ikc" path="res://scripts/usage.gd" id="26_ahgcb"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_fcnqv"]
 shader = ExtResource("2_hiawh")
@@ -114,6 +121,29 @@ corner_radius_top_right = 45
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_g4v7s"]
 size = Vector2(562, 66)
 
+[sub_resource type="SpriteFrames" id="SpriteFrames_3gngh"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("15_kk78y")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_ahgcb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_8fug2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_g53tl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_3w1jc")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
 [sub_resource type="SpriteFrames" id="SpriteFrames_g4v7s"]
 animations = [{
 "frames": [{
@@ -125,36 +155,43 @@ animations = [{
 }, {
 "duration": 1.0,
 "texture": ExtResource("3_nx2sv")
-}, {
-"duration": 1.0,
-"texture": ExtResource("4_60i0e")
 }],
 "loop": 0,
 "name": &"default",
 "speed": 5.0
-}, {
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_7orvr"]
+animations = [{
 "frames": [{
 "duration": 1.0,
-"texture": ExtResource("4_60i0e")
+"texture": null
+}, {
+"duration": 1.0,
+"texture": null
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_gp25p")
 }],
 "loop": 0,
-"name": &"light_on_both",
+"name": &"default",
 "speed": 5.0
-}, {
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_d0u6y"]
+animations = [{
 "frames": [{
 "duration": 1.0,
-"texture": ExtResource("2_k15ac")
-}],
-"loop": 0,
-"name": &"light_on_left",
-"speed": 5.0
+"texture": null
 }, {
-"frames": [{
 "duration": 1.0,
-"texture": ExtResource("3_nx2sv")
+"texture": null
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_dwffs")
 }],
 "loop": 0,
-"name": &"light_on_right",
+"name": &"default",
 "speed": 5.0
 }]
 
@@ -188,11 +225,13 @@ position = Vector2(184, 360)
 shape = SubResource("RectangleShape2D_yf5fn")
 
 [node name="monitor_anim" type="AnimatedSprite2D" parent="UI" unique_id=2037582451]
+visible = false
 sprite_frames = SubResource("SpriteFrames_yf5fn")
 animation = &"camera"
 centered = false
 
 [node name="Camera_UI" type="Control" parent="UI" unique_id=1240433754]
+visible = false
 layout_mode = 3
 anchors_preset = 0
 offset_left = 360.0
@@ -207,6 +246,7 @@ animation = &"C3"
 centered = false
 
 [node name="area_lablecamera" type="Label" parent="UI" unique_id=2083477627]
+visible = false
 offset_left = 360.0
 offset_top = 657.0
 offset_right = 921.0
@@ -221,9 +261,55 @@ text = ">>>Camera <<<"
 position = Vector2(281, 32)
 shape = SubResource("RectangleShape2D_g4v7s")
 
+[node name="power_left" type="Label" parent="UI" unique_id=478972598]
+offset_top = 608.0
+offset_right = 282.0
+offset_bottom = 671.0
+theme_override_font_sizes/font_size = 45
+text = "POWER LEFT:"
+
+[node name="usage_amount" type="Label" parent="UI" unique_id=1652241436]
+offset_top = 656.0
+offset_right = 132.0
+offset_bottom = 719.0
+theme_override_font_sizes/font_size = 45
+text = "Usage:"
+
+[node name="usageb" type="AnimatedSprite2D" parent="UI" unique_id=428095090]
+position = Vector2(160, 696)
+sprite_frames = SubResource("SpriteFrames_3gngh")
+
+[node name="power_amount" type="Label" parent="UI" unique_id=205425033]
+offset_left = 280.0
+offset_top = 608.0
+offset_right = 357.0
+offset_bottom = 671.0
+theme_override_font_sizes/font_size = 45
+text = "100"
+horizontal_alignment = 2
+
+[node name="percent_icon" type="Label" parent="UI" unique_id=713002979]
+offset_left = 360.0
+offset_top = 640.0
+offset_right = 400.0
+offset_bottom = 663.0
+text = "%"
+
 [node name="office" type="AnimatedSprite2D" parent="." unique_id=1824092135]
 scale = Vector2(1.20625, 1)
 sprite_frames = SubResource("SpriteFrames_g4v7s")
+centered = false
+
+[node name="door_l" type="AnimatedSprite2D" parent="office" unique_id=872380497]
+position = Vector2(33.16062, 23)
+scale = Vector2(1, 0.95)
+sprite_frames = SubResource("SpriteFrames_7orvr")
+centered = false
+
+[node name="door_r" type="AnimatedSprite2D" parent="office" unique_id=896627767]
+position = Vector2(-33.16062, 23)
+scale = Vector2(1, 0.95)
+sprite_frames = SubResource("SpriteFrames_d0u6y")
 centered = false
 
 [node name="ButtonL" type="Node2D" parent="office" unique_id=484608460]
@@ -284,5 +370,10 @@ position_smoothing_speed = 12.0
 [node name="Buttons" type="Node" parent="logic" unique_id=1145042253]
 script = ExtResource("7_wj18i")
 
+[node name="usage" type="Node" parent="logic" unique_id=1529752578]
+script = ExtResource("26_ahgcb")
+
 [connection signal="pressed" from="office/ButtonL/light" to="logic/Buttons" method="_on_light_L_pressed"]
+[connection signal="pressed" from="office/ButtonL/door" to="logic/Buttons" method="_on_door_L_pressed"]
 [connection signal="pressed" from="office/ButtonR/light" to="logic/Buttons" method="_on_light_R_pressed"]
+[connection signal="pressed" from="office/ButtonR/door" to="logic/Buttons" method="_on_door_R_pressed"]
