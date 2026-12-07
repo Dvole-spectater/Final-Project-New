@@ -21,4 +21,6 @@ func _on_timer_timeout() -> void:
 
 func _6am():
 	print("you win!")
+	$"../../UI/fade/AnimationPlayer".play_backwards("fade")
+	await $"../../UI/fade/AnimationPlayer".animation_finished
 	get_tree().change_scene_to_file("res://scenes/victory.tscn")

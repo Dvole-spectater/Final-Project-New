@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="sit and survive"
-run/main_scene="uid://easo404vu1rm"
+run/main_scene="uid://d0oj8cu6h6fhl"
 config/features=PackedStringArray("4.7", "Forward Plus")
 config/icon="res://icon.svg"
 
