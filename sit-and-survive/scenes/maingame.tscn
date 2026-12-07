@@ -28,6 +28,7 @@
 [ext_resource type="AudioStream" uid="uid://dviw2kp215jfl" path="res://audio/door_close.mp3" id="25_8fug2"]
 [ext_resource type="Script" uid="uid://blxutwho52ikc" path="res://scripts/usage.gd" id="26_ahgcb"]
 [ext_resource type="AudioStream" uid="uid://dtxigd3r3oysq" path="res://audio/light_on.mp3" id="26_g53tl"]
+[ext_resource type="Script" uid="uid://bg11j154kf4im" path="res://scripts/time.gd" id="29_3w1jc"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_fcnqv"]
 shader = ExtResource("2_hiawh")
@@ -312,6 +313,23 @@ offset_right = 400.0
 offset_bottom = 663.0
 text = "%"
 
+[node name="time" type="Label" parent="UI" unique_id=1124319932]
+offset_left = 1056.0
+offset_right = 1280.0
+offset_bottom = 103.0
+theme_override_font_sizes/font_size = 54
+text = "12 AM"
+horizontal_alignment = 2
+
+[node name="night" type="Label" parent="UI" unique_id=130010154]
+offset_left = 1056.0
+offset_top = 56.0
+offset_right = 1280.0
+offset_bottom = 159.0
+theme_override_font_sizes/font_size = 22
+text = "Nightwatch"
+horizontal_alignment = 2
+
 [node name="office" type="AnimatedSprite2D" parent="." unique_id=1824092135]
 scale = Vector2(1.20625, 1)
 sprite_frames = SubResource("SpriteFrames_g4v7s")
@@ -433,8 +451,16 @@ script = ExtResource("7_wj18i")
 [node name="usage" type="Node" parent="logic" unique_id=1529752578]
 script = ExtResource("26_ahgcb")
 
+[node name="Time" type="Node" parent="logic" unique_id=413415833]
+script = ExtResource("29_3w1jc")
+
+[node name="Timer" type="Timer" parent="logic/Time" unique_id=1736228863]
+wait_time = 30.0
+autostart = true
+
 [connection signal="pressed" from="office/ButtonL/light" to="logic/Buttons" method="_on_light_L_pressed"]
 [connection signal="pressed" from="office/ButtonL/door" to="logic/Buttons" method="_on_door_L_pressed"]
 [connection signal="pressed" from="office/ButtonR/light" to="logic/Buttons" method="_on_light_R_pressed"]
 [connection signal="pressed" from="office/ButtonR/door" to="logic/Buttons" method="_on_door_R_pressed"]
 [connection signal="pressed" from="office/audio/fhonk" to="logic/Buttons" method="_honk"]
+[connection signal="timeout" from="logic/Time/Timer" to="logic/Time" method="_on_timer_timeout"]
