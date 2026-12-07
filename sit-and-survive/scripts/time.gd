@@ -9,11 +9,16 @@ func _ready() -> void:
 func _time():
 	hour += 1
 	print(hour)
+	$"../../UI/time".text = str(hour) + " AM"
 	if hour == 6:
 		$Timer.stop()
-		print("you win")
-	$"../../UI/time".text = str(hour) + " AM"
-
+		await get_tree().create_timer(0.1).timeout
+		_6am()
 
 func _on_timer_timeout() -> void:
 	_time()
+
+
+func _6am():
+	print("you win!")
+	get_tree().change_scene_to_file("res://scenes/victory.tscn")

@@ -17,15 +17,16 @@ centered = false
 offset_right = 40.0
 offset_bottom = 23.0
 theme_override_font_sizes/font_size = 72
-text = "One
+text = "A
 Night
 At
-Gubby's"
+the
+Warehouse"
 
 [node name="btn_playbutton" type="Button" parent="Ui" unique_id=1060196357]
 offset_left = 40.0
-offset_top = 488.0
+offset_top = 552.0
 offset_right = 280.0
-offset_bottom = 544.0
+offset_bottom = 608.0
 theme_override_font_sizes/font_size = 24
 text = "START NIGHT"
