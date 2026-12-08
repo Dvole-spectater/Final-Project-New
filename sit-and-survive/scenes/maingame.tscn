@@ -502,7 +502,7 @@ position = Vector2(1064, 520)
 scale = Vector2(0.72, 0.72)
 sprite_frames = SubResource("SpriteFrames_7numd")
 autoplay = "default"
-frame_progress = 0.12963817
+frame_progress = 0.7177542
 
 [node name="cams" type="AnimatedSprite2D" parent="UI/camui" unique_id=1478380319]
 z_as_relative = false
@@ -521,7 +521,7 @@ modulate = Color(1, 1, 1, 0.11764706)
 z_as_relative = false
 sprite_frames = SubResource("SpriteFrames_fcnqv")
 autoplay = "default"
-frame_progress = 0.6093451
+frame_progress = 0.096113905
 centered = false
 
 [node name="red_circle" type="AnimatedSprite2D" parent="UI/camui" unique_id=915771280]
@@ -529,7 +529,7 @@ z_as_relative = false
 position = Vector2(40, 16)
 sprite_frames = SubResource("SpriteFrames_p1u0y")
 autoplay = "default"
-frame_progress = 0.50763613
+frame_progress = 0.22522797
 centered = false
 
 [node name="Label" type="Label" parent="UI/camui" unique_id=1094477463]

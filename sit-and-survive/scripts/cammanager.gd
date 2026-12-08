@@ -16,7 +16,6 @@ func _on_cam_button_mouse_entered() -> void:
 
 func _flip_cam():
 	if cams:
-		$"../../UI/camui/static".stop()
 		$"../../UI/camui".visible = false
 		$"../../UI/monitor_anim".visible = true
 		$"../../UI/cam_button".visible = false
