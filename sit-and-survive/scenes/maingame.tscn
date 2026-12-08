@@ -11,23 +11,33 @@
 [ext_resource type="Texture2D" uid="uid://cuu75cdeiv263" path="res://sprites/cam_sprites/tablet4.png" id="6_j0xcf"]
 [ext_resource type="Texture2D" uid="uid://wmm1yo16asqc" path="res://sprites/cam_sprites/tablet5.png" id="7_ruyfq"]
 [ext_resource type="Script" uid="uid://co76tjqtcubwy" path="res://scripts/buttons.gd" id="7_wj18i"]
+[ext_resource type="Texture2D" uid="uid://01d2hxduna05" path="res://other/cam_map.png" id="8_ei1ve"]
 [ext_resource type="Texture2D" uid="uid://b22s83myyustw" path="res://sprites/cam_sprites/tablet6.png" id="8_t5k4l"]
 [ext_resource type="Texture2D" uid="uid://bvm1wv5suv4xt" path="res://sprites/cam_sprites/tablet7.png" id="9_gp25p"]
+[ext_resource type="Texture2D" uid="uid://dw7vmusfe0jl6" path="res://other/cam_map2.png" id="9_hpxb8"]
 [ext_resource type="Texture2D" uid="uid://bjy1rdcpn523p" path="res://sprites/cam_povs/parts_and_service.png" id="10_8ja4j"]
 [ext_resource type="Texture2D" uid="uid://cd26finoon5bq" path="res://sprites/cam_povs/stage.png" id="10_t5k4l"]
 [ext_resource type="Texture2D" uid="uid://cku7ucnx41f3f" path="res://sprites/cam_povs/stage_nullf.png" id="11_gp25p"]
 [ext_resource type="Texture2D" uid="uid://dba5jxeqgrv8f" path="res://sprites/cam_povs/stage_nullp.png" id="12_dwffs"]
 [ext_resource type="Texture2D" uid="uid://hhy516kr7n5s" path="res://sprites/cam_povs/hallway.png" id="13_7orvr"]
 [ext_resource type="Texture2D" uid="uid://d0xp5qx2bgqo3" path="res://other/cam_borders.png" id="14_2ekwc"]
+[ext_resource type="Texture2D" uid="uid://dv7rk5hvb4atp" path="res://sprites/cam_povs/parts_and_service_p.png" id="14_4kx86"]
 [ext_resource type="Texture2D" uid="uid://qet4uuqxidf4" path="res://sprites/power_bar/bar1.png" id="15_kk78y"]
 [ext_resource type="Texture2D" uid="uid://cheijqm86rtb4" path="res://sprites/power_bar/bar2.png" id="16_ahgcb"]
+[ext_resource type="Texture2D" uid="uid://p416hgmlftp3" path="res://sprites/cam_povs/left_hall.png" id="16_e5wwc"]
+[ext_resource type="Texture2D" uid="uid://darymd28rqnag" path="res://sprites/cam_povs/left_hall_f.png" id="16_owemu"]
+[ext_resource type="Texture2D" uid="uid://dfr8i62kwkkjj" path="res://sprites/cam_povs/right_hall.png" id="17_5mnj2"]
 [ext_resource type="Texture2D" uid="uid://bpig4ck71733p" path="res://sprites/power_bar/bar3.png" id="17_8fug2"]
 [ext_resource type="Texture2D" uid="uid://cv7dp7w88t7an" path="res://sprites/cam_povs/stage_nullb.png" id="18_8vrvx"]
 [ext_resource type="Texture2D" uid="uid://deib16vs1d43c" path="res://sprites/power_bar/bar4.png" id="18_g53tl"]
+[ext_resource type="Texture2D" uid="uid://copcbwqjjr43w" path="res://sprites/cam_povs/right_hall_p.png" id="18_lfiqn"]
 [ext_resource type="Texture2D" uid="uid://bpr8j1vsu854g" path="res://sprites/power_bar/bar5.png" id="19_3w1jc"]
 [ext_resource type="Texture2D" uid="uid://cs6v5dr5ssjw0" path="res://sprites/door_sprites/office_door_L.png" id="19_gp25p"]
+[ext_resource type="Texture2D" uid="uid://bqdy8vsrs7q4k" path="res://sprites/cam_povs/hallway_b.png" id="20_ba6sm"]
 [ext_resource type="Texture2D" uid="uid://ct55rv6umhpga" path="res://sprites/door_sprites/office_door_R.png" id="20_dwffs"]
+[ext_resource type="Texture2D" uid="uid://ltfnaxry1qn5" path="res://sprites/cam_povs/hallway_p.png" id="21_q74v7"]
 [ext_resource type="Texture2D" uid="uid://dnnu5wklsenkw" path="res://other/static1.jpg" id="22_iiebd"]
+[ext_resource type="Texture2D" uid="uid://j0h41658g2o2" path="res://sprites/cam_povs/hallway_f.png" id="22_obckk"]
 [ext_resource type="Texture2D" uid="uid://d0d0o0rff36hl" path="res://other/static2.jpg" id="23_ei1ve"]
 [ext_resource type="Texture2D" uid="uid://dud7l5rqvshmp" path="res://other/static3.jpg" id="24_hpxb8"]
 [ext_resource type="AudioStream" uid="uid://dviw2kp215jfl" path="res://audio/door_close.mp3" id="25_8fug2"]
@@ -36,6 +46,9 @@
 [ext_resource type="Texture2D" uid="uid://t18dbrcxpyvp" path="res://other/static5.jpg" id="26_e5wwc"]
 [ext_resource type="AudioStream" uid="uid://dtxigd3r3oysq" path="res://audio/light_on.mp3" id="26_g53tl"]
 [ext_resource type="Script" uid="uid://bg11j154kf4im" path="res://scripts/time.gd" id="29_3w1jc"]
+[ext_resource type="Texture2D" uid="uid://drgua5dyu7wsh" path="res://other/record_red.png" id="29_hpxb8"]
+[ext_resource type="Script" uid="uid://2jta0x447r8t" path="res://scripts/cammanager.gd" id="42_5mnj2"]
+[ext_resource type="Script" uid="uid://b2ukci6uuhj6m" path="res://scripts/cameras.gd" id="49_k3xc5"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_fcnqv"]
 shader = ExtResource("2_hiawh")
@@ -47,17 +60,14 @@ shader_parameter/wrapping_mode = 0
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_yf5fn"]
 size = Vector2(368, 720)
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_d0u6y"]
-bg_color = Color(0.12041845, 0.12041847, 0.12041838, 1)
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_g4v7s"]
+bg_color = Color(0.19434929, 0.19434926, 0.19434926, 1)
 border_width_left = 150
 border_width_right = 150
-border_color = Color(0.0013632964, 0.0011143296, 0.0013260843, 1)
+border_color = Color(0, 0, 0, 1)
 border_blend = true
 corner_radius_top_left = 45
 corner_radius_top_right = 45
-
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_g4v7s"]
-size = Vector2(562, 66)
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_3gngh"]
 animations = [{
@@ -118,60 +128,160 @@ _data = {
 &"fade": SubResource("Animation_8vrvx")
 }
 
+[sub_resource type="SpriteFrames" id="SpriteFrames_7numd"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("8_ei1ve")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_hpxb8")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
 [sub_resource type="SpriteFrames" id="SpriteFrames_57qmd"]
 animations = [{
 "frames": [{
 "duration": 1.0,
 "texture": ExtResource("10_t5k4l")
-}],
-"loop": 1,
-"name": &"C1",
-"speed": 5.0
 }, {
-"frames": [{
 "duration": 1.0,
 "texture": ExtResource("11_gp25p")
-}],
-"loop": 1,
-"name": &"C1_no_freddy",
-"speed": 5.0
 }, {
-"frames": [{
 "duration": 1.0,
 "texture": ExtResource("12_dwffs")
-}],
-"loop": 1,
-"name": &"C1_no_pubby",
-"speed": 5.0
 }, {
-"frames": [{
 "duration": 1.0,
 "texture": ExtResource("18_8vrvx")
 }],
-"loop": 1,
-"name": &"C1_null",
+"loop": 0,
+"name": &"1",
 "speed": 5.0
 }, {
 "frames": [{
 "duration": 1.0,
-"texture": ExtResource("13_7orvr")
-}],
-"loop": 1,
-"name": &"C2",
-"speed": 5.0
+"texture": ExtResource("14_4kx86")
 }, {
-"frames": [{
 "duration": 1.0,
 "texture": ExtResource("10_8ja4j")
 }],
-"loop": 1,
-"name": &"C3",
+"loop": 0,
+"name": &"2",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("16_owemu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_e5wwc")
+}],
+"loop": 0,
+"name": &"3A",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("18_lfiqn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_5mnj2")
+}],
+"loop": 0,
+"name": &"3B",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("20_ba6sm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_q74v7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_obckk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_7orvr")
+}],
+"loop": 0,
+"name": &"4",
 "speed": 5.0
 }]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_fcnqv"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("22_iiebd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_ei1ve")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_hpxb8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_yiwb4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_e5wwc")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 45.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_p1u0y"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("29_hpxb8")
+}, {
+"duration": 1.0,
+"texture": null
+}],
+"loop": 1,
+"name": &"default",
+"speed": 1.0
+}]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_yf5fn"]
+bg_color = Color(0.43137255, 0.43137255, 0.43137255, 1)
+border_color = Color(0.4313402, 0.4313403, 0.43134, 1)
+border_blend = true
+corner_radius_top_left = 90
+corner_radius_top_right = 90
+corner_radius_bottom_right = 90
+corner_radius_bottom_left = 90
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_rls40"]
+bg_color = Color(9.62615e-08, 0.85003793, 0.0359941, 1)
+border_color = Color(0.4313402, 0.4313403, 0.43134, 1)
+border_blend = true
+corner_radius_top_left = 90
+corner_radius_top_right = 90
+corner_radius_bottom_right = 90
+corner_radius_bottom_left = 90
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_5mnj2"]
+bg_color = Color(0.24634585, 0.26076677, 0.26385856, 1)
+border_color = Color(0.4313402, 0.4313403, 0.43134, 1)
+border_blend = true
+corner_radius_top_left = 90
+corner_radius_top_right = 90
+corner_radius_bottom_right = 90
+corner_radius_bottom_left = 90
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_yf5fn"]
 animations = [{
 "frames": [{
+"duration": 1.0,
+"texture": null
+}, {
 "duration": 1.0,
 "texture": ExtResource("3_a4mnq")
 }, {
@@ -196,29 +306,6 @@ animations = [{
 "loop": 0,
 "name": &"camera",
 "speed": 24.0
-}]
-
-[sub_resource type="SpriteFrames" id="SpriteFrames_fcnqv"]
-animations = [{
-"frames": [{
-"duration": 1.0,
-"texture": ExtResource("22_iiebd")
-}, {
-"duration": 1.0,
-"texture": ExtResource("23_ei1ve")
-}, {
-"duration": 1.0,
-"texture": ExtResource("24_hpxb8")
-}, {
-"duration": 1.0,
-"texture": ExtResource("25_yiwb4")
-}, {
-"duration": 1.0,
-"texture": ExtResource("26_e5wwc")
-}],
-"loop": 1,
-"name": &"default",
-"speed": 5.0
 }]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_g4v7s"]
@@ -316,23 +403,22 @@ visible = false
 position = Vector2(184, 360)
 shape = SubResource("RectangleShape2D_yf5fn")
 
-[node name="area_lablecamera" type="Label" parent="UI" unique_id=2083477627]
-visible = false
-offset_left = 360.0
-offset_top = 657.0
-offset_right = 921.0
-offset_bottom = 722.0
+[node name="cam_button" type="Button" parent="UI" unique_id=466699911]
+z_index = 26
+offset_left = 400.0
+offset_top = 672.0
+offset_right = 961.0
+offset_bottom = 721.0
 theme_override_font_sizes/font_size = 35
-theme_override_styles/normal = SubResource("StyleBoxFlat_d0u6y")
+theme_override_styles/normal = SubResource("StyleBoxFlat_g4v7s")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_g4v7s")
+theme_override_styles/hover = SubResource("StyleBoxFlat_g4v7s")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_g4v7s")
+theme_override_styles/focus = SubResource("StyleBoxFlat_g4v7s")
 text = ">>>Camera <<<"
 
-[node name="area_camerahover" type="Area2D" parent="UI/area_lablecamera" unique_id=206438343]
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="UI/area_lablecamera/area_camerahover" unique_id=793715069]
-position = Vector2(281, 32)
-shape = SubResource("RectangleShape2D_g4v7s")
-
 [node name="power_left" type="Label" parent="UI" unique_id=478972598]
+z_index = 1
 offset_left = 56.0
 offset_top = 608.0
 offset_right = 338.0
@@ -341,6 +427,7 @@ theme_override_font_sizes/font_size = 35
 text = "POWER LEFT:"
 
 [node name="usage_amount" type="Label" parent="UI" unique_id=1652241436]
+z_index = 1
 offset_left = 56.0
 offset_top = 640.0
 offset_right = 188.0
@@ -349,10 +436,12 @@ theme_override_font_sizes/font_size = 35
 text = "Usage:"
 
 [node name="usageb" type="AnimatedSprite2D" parent="UI" unique_id=428095090]
+z_index = 1
 position = Vector2(184, 672)
 sprite_frames = SubResource("SpriteFrames_3gngh")
 
 [node name="power_amount" type="Label" parent="UI" unique_id=205425033]
+z_index = 1
 offset_left = 280.0
 offset_top = 600.0
 offset_right = 357.0
@@ -362,6 +451,7 @@ text = "100"
 horizontal_alignment = 2
 
 [node name="percent_icon" type="Label" parent="UI" unique_id=713002979]
+z_index = 1
 offset_left = 360.0
 offset_top = 632.0
 offset_right = 400.0
@@ -369,6 +459,7 @@ offset_bottom = 655.0
 text = "%"
 
 [node name="time" type="Label" parent="UI" unique_id=1124319932]
+z_index = 1
 offset_left = 1008.0
 offset_top = 32.0
 offset_right = 1232.0
@@ -378,6 +469,7 @@ text = "12 AM"
 horizontal_alignment = 2
 
 [node name="night" type="Label" parent="UI" unique_id=130010154]
+z_index = 1
 offset_left = 1008.0
 offset_top = 88.0
 offset_right = 1232.0
@@ -403,11 +495,20 @@ autoplay = &"fade"
 visible = false
 z_index = -1
 
+[node name="cam_map" type="AnimatedSprite2D" parent="UI/camui" unique_id=305002036]
+z_index = 1
+z_as_relative = false
+position = Vector2(1064, 520)
+scale = Vector2(0.72, 0.72)
+sprite_frames = SubResource("SpriteFrames_7numd")
+autoplay = "default"
+frame_progress = 0.12963817
+
 [node name="cams" type="AnimatedSprite2D" parent="UI/camui" unique_id=1478380319]
 z_as_relative = false
 scale = Vector2(0.99999994, 0.99999994)
 sprite_frames = SubResource("SpriteFrames_57qmd")
-animation = &"C1"
+animation = &"4"
 centered = false
 
 [node name="CamBorders" type="Sprite2D" parent="UI/camui" unique_id=1356498814]
@@ -415,25 +516,119 @@ z_index = 1
 texture = ExtResource("14_2ekwc")
 centered = false
 
-[node name="monitor_anim" type="AnimatedSprite2D" parent="UI/camui" unique_id=2037582451]
-sprite_frames = SubResource("SpriteFrames_yf5fn")
-animation = &"camera"
-frame = 6
-frame_progress = 1.0
-centered = false
-
-[node name="ColorRect" type="ColorRect" parent="UI/camui" unique_id=664764282]
-z_index = -1
-z_as_relative = false
-offset_right = 1280.0
-offset_bottom = 720.0
-color = Color(0, 0, 0, 1)
-
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="UI/camui" unique_id=130818171]
+[node name="static" type="AnimatedSprite2D" parent="UI/camui" unique_id=130818171]
 modulate = Color(1, 1, 1, 0.11764706)
 z_as_relative = false
 sprite_frames = SubResource("SpriteFrames_fcnqv")
-frame_progress = 0.3944164
+autoplay = "default"
+frame_progress = 0.6093451
+centered = false
+
+[node name="red_circle" type="AnimatedSprite2D" parent="UI/camui" unique_id=915771280]
+z_as_relative = false
+position = Vector2(40, 16)
+sprite_frames = SubResource("SpriteFrames_p1u0y")
+autoplay = "default"
+frame_progress = 0.50763613
+centered = false
+
+[node name="Label" type="Label" parent="UI/camui" unique_id=1094477463]
+z_as_relative = false
+offset_left = 872.0
+offset_top = 272.0
+offset_right = 1109.0
+offset_bottom = 321.0
+theme_override_font_sizes/font_size = 35
+text = "Storage Room"
+
+[node name="buttons" type="Node2D" parent="UI/camui" unique_id=1275788744]
+z_index = 1
+z_as_relative = false
+
+[node name="1" type="Node2D" parent="UI/camui/buttons" unique_id=945442130]
+
+[node name="Button" type="Button" parent="UI/camui/buttons/1" unique_id=1082163804]
+offset_left = 1000.0
+offset_top = 632.0
+offset_right = 1045.0
+offset_bottom = 689.0
+theme_override_font_sizes/font_size = 15
+theme_override_styles/normal = SubResource("StyleBoxFlat_yf5fn")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_rls40")
+theme_override_styles/hover = SubResource("StyleBoxFlat_5mnj2")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_yf5fn")
+theme_override_styles/focus = SubResource("StyleBoxFlat_yf5fn")
+text = "Cam
+1"
+
+[node name="2" type="Node2D" parent="UI/camui/buttons" unique_id=545132905]
+
+[node name="Button" type="Button" parent="UI/camui/buttons/2" unique_id=1367816394]
+offset_left = 1128.0
+offset_top = 488.0
+offset_right = 1173.0
+offset_bottom = 545.0
+theme_override_font_sizes/font_size = 15
+theme_override_styles/normal = SubResource("StyleBoxFlat_yf5fn")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_rls40")
+theme_override_styles/hover = SubResource("StyleBoxFlat_5mnj2")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_yf5fn")
+theme_override_styles/focus = SubResource("StyleBoxFlat_yf5fn")
+text = "Cam
+2"
+
+[node name="3" type="Node2D" parent="UI/camui/buttons" unique_id=1868112144]
+
+[node name="Button" type="Button" parent="UI/camui/buttons/3" unique_id=609097240]
+offset_left = 1072.0
+offset_top = 392.0
+offset_right = 1117.0
+offset_bottom = 449.0
+theme_override_font_sizes/font_size = 15
+theme_override_styles/normal = SubResource("StyleBoxFlat_yf5fn")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_rls40")
+theme_override_styles/hover = SubResource("StyleBoxFlat_5mnj2")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_yf5fn")
+theme_override_styles/focus = SubResource("StyleBoxFlat_yf5fn")
+text = "Cam
+3B"
+
+[node name="4" type="Node2D" parent="UI/camui/buttons" unique_id=1988726174]
+
+[node name="Button" type="Button" parent="UI/camui/buttons/4" unique_id=1709215769]
+offset_left = 944.0
+offset_top = 392.0
+offset_right = 989.0
+offset_bottom = 449.0
+theme_override_font_sizes/font_size = 15
+theme_override_styles/normal = SubResource("StyleBoxFlat_yf5fn")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_rls40")
+theme_override_styles/hover = SubResource("StyleBoxFlat_5mnj2")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_yf5fn")
+theme_override_styles/focus = SubResource("StyleBoxFlat_yf5fn")
+text = "Cam
+3A"
+
+[node name="5" type="Node2D" parent="UI/camui/buttons" unique_id=615490780]
+
+[node name="Button" type="Button" parent="UI/camui/buttons/5" unique_id=1494709215]
+offset_left = 904.0
+offset_top = 528.0
+offset_right = 949.0
+offset_bottom = 585.0
+theme_override_font_sizes/font_size = 15
+theme_override_styles/normal = SubResource("StyleBoxFlat_yf5fn")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_rls40")
+theme_override_styles/hover = SubResource("StyleBoxFlat_5mnj2")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_yf5fn")
+theme_override_styles/focus = SubResource("StyleBoxFlat_yf5fn")
+text = "Cam
+4"
+
+[node name="monitor_anim" type="AnimatedSprite2D" parent="UI" unique_id=2037582451]
+z_as_relative = false
+sprite_frames = SubResource("SpriteFrames_yf5fn")
+animation = &"camera"
 centered = false
 
 [node name="office" type="AnimatedSprite2D" parent="." unique_id=1824092135]
@@ -549,6 +744,12 @@ position = Vector2(640, 360)
 position_smoothing_enabled = true
 position_smoothing_speed = 12.0
 
+[node name="cam_button_press" type="AudioStreamPlayer" parent="." unique_id=2111423635]
+stream = ExtResource("25_8fug2")
+volume_db = -19.312
+pitch_scale = 10.0
+mix_target = 2
+
 [node name="logic" type="Node" parent="." unique_id=193889280]
 
 [node name="Buttons" type="Node" parent="logic" unique_id=1145042253]
@@ -561,8 +762,21 @@ script = ExtResource("26_ahgcb")
 script = ExtResource("29_3w1jc")
 
 [node name="Timer" type="Timer" parent="logic/Time" unique_id=1736228863]
+wait_time = 23.855
 autostart = true
 
+[node name="cammanager" type="Node" parent="logic" unique_id=1639408697]
+script = ExtResource("42_5mnj2")
+
+[node name="cameras" type="Node" parent="logic" unique_id=1468679508]
+script = ExtResource("49_k3xc5")
+
+[connection signal="mouse_entered" from="UI/cam_button" to="logic/cammanager" method="_on_cam_button_mouse_entered"]
+[connection signal="pressed" from="UI/camui/buttons/1/Button" to="logic/cameras" method="_on_button1_pressed"]
+[connection signal="pressed" from="UI/camui/buttons/2/Button" to="logic/cameras" method="_on_button2_pressed"]
+[connection signal="pressed" from="UI/camui/buttons/3/Button" to="logic/cameras" method="_on_button3_pressed"]
+[connection signal="pressed" from="UI/camui/buttons/4/Button" to="logic/cameras" method="_on_button4_pressed"]
+[connection signal="pressed" from="UI/camui/buttons/5/Button" to="logic/cameras" method="_on_button5_pressed"]
 [connection signal="pressed" from="office/ButtonL/light" to="logic/Buttons" method="_on_light_L_pressed"]
 [connection signal="pressed" from="office/ButtonL/door" to="logic/Buttons" method="_on_door_L_pressed"]
 [connection signal="pressed" from="office/ButtonR/light" to="logic/Buttons" method="_on_light_R_pressed"]
