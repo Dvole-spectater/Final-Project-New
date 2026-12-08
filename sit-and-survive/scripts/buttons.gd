@@ -1,4 +1,6 @@
 extends Node
+@onready var office: AnimatedSprite2D = $"../../office"
+@onready var pubby: Node = $"../Pubby"
 @onready var door_l: AnimatedSprite2D = $"../../office/door_l"
 @onready var door_r: AnimatedSprite2D = $"../../office/door_r"
 
@@ -15,6 +17,13 @@ var l_sprited := 0
 var r_sprited := 0
 
 var tempuse = 1
+var l_scared = false
+
+func _process(delta: float) -> void:
+	if l_light or r_light:
+		if l_light:
+			office.frame = 3 if pubby.pub_pos == 6 else 1
+			
 
 func _on_light_L_pressed() -> void:
 	l_light = !l_light
@@ -22,6 +31,7 @@ func _on_light_L_pressed() -> void:
 		$"../../office/audio/ll".play()
 		l_sprite += 1
 		tempuse += 1
+		_door_scare_check()
 		if r_light:
 			r_light = false
 			r_sprite -= 2
@@ -93,3 +103,9 @@ func _on_door_R_pressed() -> void:
 
 func _honk() -> void:
 	$"../../office/audio/honk".play()
+
+
+func _door_scare_check():
+	if !l_scared and pubby.pub_pos == 6:
+		l_scared = true
+		$"../../office/audio/shock".play()

@@ -44,3 +44,5 @@ offset_right = 1232.0
 offset_bottom = 216.0
 theme_override_font_sizes/font_size = 24
 text = "GO TO MENU"
+
+[connection signal="pressed" from="UI/btn_tomenu" to="." method="_on_btn_tomenu_pressed"]

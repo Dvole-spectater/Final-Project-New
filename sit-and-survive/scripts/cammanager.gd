@@ -16,6 +16,8 @@ func _on_cam_button_mouse_entered() -> void:
 
 func _flip_cam():
 	if cams:
+		buttons.tempuse -= 1
+		buttons._upd_frames()
 		$"../../UI/camui".visible = false
 		$"../../UI/monitor_anim".visible = true
 		$"../../UI/cam_button".visible = false
@@ -29,6 +31,7 @@ func _flip_cam():
 		await get_tree().create_timer(0.5)
 		$"../../UI/cam_button".visible = true
 	else:
+		buttons.tempuse += 1
 		_check_l()
 		$"../../UI/monitor_anim".visible = true
 		$"../../UI/cam_button".visible = false
